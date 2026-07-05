@@ -5,6 +5,7 @@ import maizeCropCover from "../assets/maizeCrop.avif"
 import Divider from '../components/Divider'
 import TextUtil from '../components/TextUtil'
 import PropertiesCard from '../components/PropertiesCard'
+import StepCard from '../components/StepCard'
 
 export default function Home() {
 
@@ -48,7 +49,7 @@ export default function Home() {
 
       <Divider/>
 
-      <section className='flex justify-center flex-col items-center gap-4 bg-background-body sm:px-4'>
+      <section className='flex justify-center flex-col items-center gap-4 bg-background-body sm:px-4 sm:pb-10'>
 
         <TextUtil wantBeforeContent={true} text={"why agrinsense"}/>
         <p className='text-center text-primary text-2xl font-semibold'>Everything a scouting notebook should be &mdash; digitized</p>
@@ -71,6 +72,19 @@ export default function Home() {
         </div>
       </section>
 
+      <section className='flex justify-center flex-col items-center gap-4 sm:px-4 py-10'>
+
+        <TextUtil wantBeforeContent={true} text={"how it works ?"}/>
+        <p className='text-center text-primary text-2xl font-semibold'>Three steps, one field report.</p>
+
+        <div className="grid sm:grid-cols-1  lg:grid-cols-3 gap-4">
+          <StepCard stepText={"01 / upload"} title={"Snap or upload a leaf photo"} desc={"Drag a photo in, or use your phone camera directly on the Detection page. JPG, PNG, or WEBP."}/>
+
+          <StepCard stepText={"02 / ANALYZE"} title={"The model scans for symptoms"} desc={"Leaf pattern, discoloration, and lesion shape are compared against our trained disease library."}/>
+
+          <StepCard stepText={"03 / RESULTS"} title={"Get a full field report"} desc={"Disease name, confidence, symptoms, prevention, treatment, and recovery time — all in one card."}/>
+        </div>
+      </section>
       
     </main>
   )
