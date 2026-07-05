@@ -1,5 +1,5 @@
 import React from 'react'
-import { LuCamera, LuUpload } from 'react-icons/lu'
+import { LuArrowUp, LuUpload } from 'react-icons/lu'
 import Properties from '../components/Properties'
 import maizeCropCover from "../assets/maizeCrop.avif"
 import Divider from '../components/Divider'
@@ -8,6 +8,7 @@ import PropertiesCard from '../components/PropertiesCard'
 import StepCard from '../components/StepCard'
 import BenefitCard from '../components/BenefitCard'
 import cropCover from "../assets/cropCover.avif"
+import FAQList from '@/components/FAQList'
 
 export default function Home() {
 
@@ -108,7 +109,29 @@ export default function Home() {
         </div>
       </section>
 
-      
+      <section className='flex flex-col justify-center gap-4 items-center py-10'>
+        <TextUtil wantBeforeContent={true} text={"quick answers"}/>
+        <p className='text-left text-primary text-2xl font-semibold'>Frequently asked questions.</p>
+
+        <FAQList 
+        ques={[
+          "Is AgriSense free to use?",
+          "Which crops are supported?",
+          "Does it work without internet?"
+        ]} 
+        ans={[
+          "The core detection tool is free for individual farmers. Cooperatives and agri-businesses can unlock bulk scanning on a paid plan.",
+          "118 crops as of this season, spanning cereals, pulses, vegetables, fruit, and cash crops. See the full list on the Crop Information page.",
+          "You can queue photos offline; they'll analyze automatically once your connection returns."
+        ]}/>
+
+        <button className='btn-2 gap-2 outline-0 bg-white hover:bg-primary'>
+          View all FAQs
+          <LuArrowUp className='sm:icon-sm rotate-90'/>
+        </button>
+        
+      </section>
+
     </main>
   )
 }
