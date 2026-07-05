@@ -4,13 +4,14 @@ import Properties from '../components/Properties'
 import maizeCropCover from "../assets/maizeCrop.avif"
 import Divider from '../components/Divider'
 import TextUtil from '../components/TextUtil'
+import PropertiesCard from '../components/PropertiesCard'
 
 export default function Home() {
 
   return (
-    <main className='sm:px-4 bg-background-body'>
+    <main className=''>
 
-      <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-4'>
+      <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-4 bg-background-body sm:px-4'>
 
         <div className='flex flex-col gap-4 py-10 lg:w-1/2'>
           
@@ -47,10 +48,30 @@ export default function Home() {
 
       <Divider/>
 
-      <section className='flex justify-center flex-col items-center gap-4'>
+      <section className='flex justify-center flex-col items-center gap-4 bg-background-body sm:px-4'>
+
         <TextUtil wantBeforeContent={true} text={"why agrinsense"}/>
-        <p className='text-center text-primary text-2xl font-semibold'>Everything a scouting notebook <br/> should be &mdash; digitized</p>
+        <p className='text-center text-primary text-2xl font-semibold'>Everything a scouting notebook should be &mdash; digitized</p>
+
+        <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <PropertiesCard
+            icon="fa-bolt"
+            title="Instant field reports"
+            desc="Drop a photo in and get a structured diagnosis back in seconds — symptoms, spread risk, and treatment in one card."/>
+
+          <PropertiesCard
+            icon="fa-seedling"
+            title="118 crops & counting"
+            desc="From wheat and rice to cotton and chili — browse a growing library of crops and the diseases that trouble them."/>
+
+          <PropertiesCard
+            icon="fa-chart-line"
+            title="Track every scan"
+            desc="Every upload lands in your dashboard, so you can watch patterns across fields and seasons over time."/>
+        </div>
       </section>
+
+      
     </main>
   )
 }
