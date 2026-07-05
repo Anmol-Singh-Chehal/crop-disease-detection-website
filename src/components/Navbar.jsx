@@ -43,10 +43,10 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className='flex justify-between items-center px-10 py-5 border-b-gray-300 border-b backdrop-blur-md sticky'>
+      <nav className='flex justify-between items-center px-6 py-5 border-b-gray-300 border-b backdrop-blur-md sticky'>
         <div className="flex justify-center items-center gap-1">
           <img className='sm:icon-sm md:size-6 lg:size-7' src={leafIcon} alt="icon"/>
-          <a href="/" className="sm:heading-lg  text-primary">AgriSense</a>
+          <a href="/" className="sm:heading-lg  text-primary font-semibold">AgriSense</a>
         </div>
 
         <div className='justify-center items-center gap-3 sm:hidden md:flex lg:flex'>
@@ -73,7 +73,7 @@ export default function Navbar() {
         ref={navRef}
         className={`
           border border-gray-300
-          absolute right-0 top-0
+          fixed right-0 top-0
           h-full w-1/2
           backdrop-blur-md
           z-20

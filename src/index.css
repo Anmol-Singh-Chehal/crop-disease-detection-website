@@ -4,9 +4,9 @@
 @import "tailwindcss";
 
 @theme {
-  --breakpoint-sm: 376px;
-  --breakpoint-md: 768px;
-  --breakpoint-lg: 1020px;
+  --breakpoint-sm: 300px;
+  --breakpoint-md: 600px;
+  --breakpoint-lg: 900px;
 
   --font-primary:'Fraunces', Georgia, serif;
   --font-secondary:'Work Sans', -apple-system, sans-serif;
@@ -14,7 +14,7 @@
 
   --color-primary: #16302A;
   --color-secondary: #5B6A5F;
-  --color-muted: #B87A20;
+  --color-muted: #C98B2B;
   --color-background-body: #F3EFE3;
   --color-ink: #3C260A;
 }
@@ -31,26 +31,38 @@
   * {
     font-family: "Fraunces", serif;
   }
-  body{
+  html, body{
     overflow-x: hidden;
+    width: 100%;
   }
 }
 
 @layer components {
-
+  .btn-1{
+    @apply font-secondary font-semibold rounded-full bg-muted text-[#482E0D] sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer sm:text-sm
+  }
+  .btn-2{
+    @apply font-secondary font-semibold rounded-full bg-background-body text-primary sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer outline-1 outline-primary sm:text-sm hover:bg-primary hover:text-white transition duration-500 ease-in-out
+  }
+  .line{
+    flex:1;
+    height:1px;
+    background:linear-gradient(90deg, transparent, 
+    #2C3D34, transparent);
+  }
 }
 
 @utility heading-sm {
-  @apply font-semibold text-[14px];
+  @apply text-[14px];
 }
 @utility heading-md {
-  @apply font-semibold text-[18px];
+  @apply text-[18px];
 }
 @utility heading-lg {
-  @apply font-semibold text-[22px];
+  @apply text-[22px];
 }
 @utility heading-xl {
-  @apply font-semibold text-[26px];
+  @apply text-[26px];
 }
 
 @utility icon-sm { 
