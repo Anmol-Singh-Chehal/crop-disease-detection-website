@@ -1,1 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 376px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1020px;
+
+  --color-primary: #16302A;
+  --color-secondary: #5B6A5F;
+  --color-muted: #B87A20;
+  --color-background-body: #F3EFE3;
+  --color-ink: #3C260A;
+}
+
+.dark{
+  --color-primary: #16302A;
+  --color-secondary: #5B6A5F;
+  --color-muted: #B87A20;
+  --color-background: #F3EFE3;
+  --color-ink: #3C260A;
+}
+
+@layer base {
+  * {
+    font-family: "Fraunces", serif;
+  }
+}
+
+@layer components {
+
+}
+
+@utility heading-sm {
+  @apply font-semibold text-[14px];
+}
+@utility heading-md {
+  @apply font-semibold text-[18px];
+}
+@utility heading-lg {
+  @apply font-semibold text-[22px];
+}
+@utility heading-xl {
+  @apply font-semibold text-[26px];
+}
+
+@utility icon-sm { 
+  @apply size-5;
+}
+@utility icon-md {
+  @apply size-7;
+}
+@utility icon-lg {
+  @apply size-9;
+}
+@utility icon-xl {
+  @apply size-11;
+}
