@@ -6,6 +6,8 @@ import Divider from '../components/Divider'
 import TextUtil from '../components/TextUtil'
 import PropertiesCard from '../components/PropertiesCard'
 import StepCard from '../components/StepCard'
+import BenefitCard from '../components/BenefitCard'
+import cropCover from "../assets/cropCover.avif"
 
 export default function Home() {
 
@@ -85,6 +87,27 @@ export default function Home() {
           <StepCard stepText={"03 / RESULTS"} title={"Get a full field report"} desc={"Disease name, confidence, symptoms, prevention, treatment, and recovery time — all in one card."}/>
         </div>
       </section>
+
+      <section className='bg-background-body sm:px-4 flex lg:flex-row sm:flex-col gap-4 items-center pb-10'>
+
+        <div className='flex flex-col gap-4 py-10 lg:w-1/2'>
+          <TextUtil wantBeforeContent={true} text={"benefits"}/>
+          <p className='text-left text-primary text-2xl font-semibold'>Built for the person walking the rows, not just the lab.</p>
+
+          <div className="flex flex-col gap-4">
+            <BenefitCard icon={"fa-clock"} title={"Catch it early"} desc={"Spot disease while it's still one leaf, not one hectare."}/>
+
+            <BenefitCard icon={"fa-leaf"} title={"Organic-first advice"} desc={"Every report includes an organic solution alongside chemical options."}/>
+
+            <BenefitCard icon={"fa-wifi"} title={"Works offline-first"} desc={"Queue scans in low signal and sync your history once you're back online."}/>
+          </div>
+        </div>
+
+        <div className='rounded-2xl overflow-clip lg:w-1/2'>
+          <img src={cropCover} alt="crop-image" />
+        </div>
+      </section>
+
       
     </main>
   )
