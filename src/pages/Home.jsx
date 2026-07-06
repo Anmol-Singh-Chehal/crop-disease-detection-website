@@ -13,14 +13,14 @@ import FAQList from '@/components/FAQList'
 export default function Home() {
 
   return (
-    <main className=''>
+    <main className='pt-16'>
 
-      <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-4 bg-background-body sm:px-4'>
+      <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-4 bg-background-body sm:px-4 lg:px-10'>
 
         <div className='flex flex-col gap-4 py-10 lg:w-1/2'>
           
           <TextUtil wantBeforeContent={true} text={"AI-Powered · Crop Disease Detection"}/>
-          <h1 className='sm:text-3xl text-primary leading-tight font-semibold'>
+          <h1 className='sm:text-3xl md:text-4xl lg:text-5xl text-primary leading-tight font-semibold'>
             Read the crop <br/> before it reads you.
           </h1>
 
@@ -52,10 +52,10 @@ export default function Home() {
 
       <Divider/>
 
-      <section className='flex justify-center flex-col items-center gap-4 bg-background-body sm:px-4 sm:pb-10'>
+      <section className='flex justify-center flex-col items-center gap-4 bg-background-body sm:px-4 lg:px-10 sm:pb-10'>
 
         <TextUtil wantBeforeContent={true} text={"why agrinsense"}/>
-        <p className='text-center text-primary text-2xl font-semibold'>Everything a scouting notebook should be &mdash; digitized</p>
+        <p className='text-center text-primary sm:text-2xl md:heading-xl font-semibold'>Everything a scouting notebook should be &mdash; digitized</p>
 
         <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <PropertiesCard
@@ -75,10 +75,10 @@ export default function Home() {
         </div>
       </section>
 
-      <section className='flex justify-center flex-col items-center gap-4 sm:px-4 py-10'>
+      <section className='flex justify-center flex-col items-center gap-4 sm:px-4 lg:px-10 py-10'>
 
         <TextUtil wantBeforeContent={true} text={"how it works ?"}/>
-        <p className='text-center text-primary text-2xl font-semibold'>Three steps, one field report.</p>
+        <p className='text-center text-primary sm:text-2xl font-semibold md:heading-xl'>Three steps, one field report.</p>
 
         <div className="grid sm:grid-cols-1  lg:grid-cols-3 gap-4">
           <StepCard stepText={"01 / upload"} title={"Snap or upload a leaf photo"} desc={"Drag a photo in, or use your phone camera directly on the Detection page. JPG, PNG, or WEBP."}/>
@@ -89,11 +89,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section className='bg-background-body sm:px-4 flex lg:flex-row sm:flex-col gap-4 items-center pb-10'>
+      <section className='bg-background-body sm:px-4 lg:px-10 flex lg:flex-row sm:flex-col gap-4 items-center pb-10'>
 
         <div className='flex flex-col gap-4 py-10 lg:w-1/2'>
           <TextUtil wantBeforeContent={true} text={"benefits"}/>
-          <p className='text-left text-primary text-2xl font-semibold'>Built for the person walking the rows, not just the lab.</p>
+          <p className='text-left text-primary sm:text-2xl font-semibold md:heading-xl'>Built for the person walking the rows, not just the lab.</p>
 
           <div className="flex flex-col gap-4">
             <BenefitCard icon={"fa-clock"} title={"Catch it early"} desc={"Spot disease while it's still one leaf, not one hectare."}/>
@@ -111,7 +111,7 @@ export default function Home() {
 
       <section className='flex flex-col justify-center gap-4 items-center py-10'>
         <TextUtil wantBeforeContent={true} text={"quick answers"}/>
-        <p className='text-left text-primary text-2xl font-semibold'>Frequently asked questions.</p>
+        <p className='text-left text-primary sm:text-2xl font-semibold md:heading-xl'>Frequently asked questions.</p>
 
         <FAQList 
         ques={[

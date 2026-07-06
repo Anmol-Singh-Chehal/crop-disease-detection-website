@@ -6,7 +6,7 @@ const CountUp = CountUpModule.default;
 export default function Properties({ value, duration, suffix, text, decimals}) {
   return (
     <div className='flex flex-col text-primary gap-2 shrink-0'>
-      <CountUp className="sm:text-4xl"
+      <CountUp className="sm:text-4xl font-semibold"
         end={value}
         decimals={decimals}
         duration={duration}
