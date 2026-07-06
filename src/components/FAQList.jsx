@@ -17,7 +17,7 @@ export default function FAQList({ ques, ans }) {
         <AccordionItem
           key={index}
           value={`item-${index}`}
-          className="w-[70%] py-4 border-secondary"
+          className="w-[80%] py-4 border-secondary"
         >
           <AccordionTrigger className="sm:text-md text-primary font-semibold">
             {question}

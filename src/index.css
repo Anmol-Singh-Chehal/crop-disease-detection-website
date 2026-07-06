@@ -19,6 +19,7 @@
   --color-secondary: #5B6A5F;
   --color-muted: #C98B2B;
   --color-background-body: #F3EFE3;
+  --color-ink: #3C260A;
 }
 
 .dark{
@@ -44,7 +45,7 @@
 
 @layer components {
   .btn-1{
-    @apply font-secondary font-semibold rounded-full bg-muted text-[#482E0D] sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer sm:text-sm
+    @apply font-secondary font-semibold rounded-full bg-muted text-ink sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer sm:text-sm
   }
   .btn-2{
     @apply font-secondary font-semibold rounded-full bg-background-body text-primary sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer outline-1 outline-primary sm:text-sm hover:bg-primary hover:text-white transition duration-500 ease-in-out
