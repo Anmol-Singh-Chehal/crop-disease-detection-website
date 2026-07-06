@@ -1,15 +1,14 @@
 import React from 'react'
 import Navbar from './components/Navbar'
-import Home from './pages/Home'
 import Footer from './components/Footer'
 import GoPageTopButton from './components/GoPageTopButton'
-import AboutUs from './pages/AboutUs'
+import ContactUs from './pages/ContactUs'
 
 export default function App() {
   return (
     <>
       <Navbar/>
-      <AboutUs/>
+      <ContactUs/>
       <Footer/>
       <GoPageTopButton/>
     </>
