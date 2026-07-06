@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className='bg-primary'>
 
       <section className='py-15 flex flex-col justify-center items-center gap-2 sm:px-4 lg:px-10'>
-        <h1 className='sm:text-2xl md:heading-xl font-semibold  text-white'>Got a leaf that doesn't look right?</h1>
+        <h1 className='sm:text-2xl md:heading-xl font-semibold  text-white text-center'>Got a leaf that doesn't look right?</h1>
         <p className='sm:text-md font-secondary text-gray-300 text-center'>Run your first scan in under a minute, or reach out to our agronomy team for a second opinion.</p>
         <div className='flex gap-4'>
           <button className='btn-1 shadow-muted shadow-[0_10px_24px_-10px_rgba(201,138,43,0.45)] hover:-translate-y-1 ease-in-out duration-300 hover:text-white hover:bg-[#af741c]'>Start a Scan</button>

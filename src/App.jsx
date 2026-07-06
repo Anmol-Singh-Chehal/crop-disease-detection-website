@@ -3,12 +3,13 @@ import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import Footer from './components/Footer'
 import GoPageTopButton from './components/GoPageTopButton'
+import AboutUs from './pages/AboutUs'
 
 export default function App() {
   return (
     <>
       <Navbar/>
-      <Home/>
+      <AboutUs/>
       <Footer/>
       <GoPageTopButton/>
     </>
