@@ -13,6 +13,7 @@ import {
   LuPhone,
 } from "react-icons/lu";
 import { useState, useRef, useEffect } from 'react';
+import { NavLink } from 'react-router-dom';
 
 export default function Navbar() {
   const { theme, setTheme } = useTheme();
@@ -46,35 +47,56 @@ export default function Navbar() {
       <nav
         className="
           fixed top-0 left-0 w-full z-40
-          flex justify-between items-center
           px-6 py-5
           border-b border-white/20
           bg-white/20
           backdrop-blur-2xl
-          backdrop-saturate-150">
-        <div className="flex justify-center items-center gap-1">
-          <img className='sm:icon-sm md:size-6 lg:size-7' src={leafIcon} alt="icon"/>
-          <a href="/" className="sm:heading-lg  text-primary font-semibold">AgriSense</a>
+          backdrop-saturate-150 flex md:px-10">
+        
+        <div className='flex justify-between items-center w-full'>
+          <div className="flex justify-center items-center gap-1">
+            <img className='sm:icon-sm md:size-6 lg:size-7' src={leafIcon} alt="icon"/>
+            <NavLink to="/" className="sm:heading-lg  text-primary font-semibold">AgriSense</NavLink>
+          </div>
+
+          <div className='justify-center items-center gap-3 sm:hidden md:flex lg:flex'>
+
+            <NavLink className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          } 
+          to="/detection">Detection</NavLink>
+
+            <NavLink className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          } 
+          to="/about-us">About Us</NavLink>
+
+            <NavLink className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          } 
+          to="/contact-us">Contact Us</NavLink>
+          
+          </div>
         </div>
 
-        <div className='justify-center items-center gap-3 sm:hidden md:flex lg:flex'>
-          <a href="">How It Works?</a>
-          <a href="">Detection</a>
-          <a href="">About Us</a>
-          <a href="">Contact Us</a>
-        </div>
-
-        <div className='sm:flex md:hidden lg:hidden gap-3 items-center'>
-          <button className='group size-8 rounded-full hover:cursor-pointer outline-1 outline-gray-400 bg-gray-100 flex items-center justify-center hover:outline-0 hover:bg-primary hover:outline-primary'
+        <div className='sm:flex gap-3 items-center'>
+          <button className='group size-8 md:size-10 rounded-full hover:cursor-pointer outline-1 outline-gray-400 bg-gray-100 flex items-center justify-center hover:outline-0 hover:bg-primary hover:outline-primary md:ml-6'
           onClick={()=>{
             (theme=="light") ? setTheme("dark") : setTheme("light");
           }}>
             { 
-            theme == "light" ? <LuMoon className='text-primary sm:icon-sm group-hover:text-white'/> : <LuSun className='sm:icon-sm text-primary group-hover:text-white'/>
+            theme == "light" ? <LuMoon className='text-primary sm:icon-sm group-hover:text-white'/> : <LuSun className='sm:icon-sm md:icon-md text-primary group-hover:text-white'/>
             }
           </button>
-          <LuMenu className="sm:icon-md hover:cursor-pointer" onClick={toggleMenu}/>
+          <LuMenu className="sm:icon-md md:hidden hover:cursor-pointer" onClick={toggleMenu}/>
         </div>
+
       </nav>
 
       <div
@@ -96,7 +118,7 @@ export default function Navbar() {
           <div className="flex justify-between items-center  px-2 py-2">
             <div className='flex justify-center items-center gap-1'>
               <img className='sm:icon-sm md:size-6 lg:size-7' src={leafIcon} alt="icon"/>
-              <a href="/" className="sm:heading-md  text-primary">AgriSense</a>
+              <NavLink to="/" className="sm:heading-md  text-primary">AgriSense</NavLink>
             </div>
 
             <LuX className='sm:icon-sm hover:cursor-pointer' onClick={toggleMenu}/>
@@ -106,26 +128,44 @@ export default function Navbar() {
         <hr className='text-white/20'/>
 
         <div className='flex flex-col sm:text-md gap-2 py-4 px-2'>
-          <a href='' className='flex gap-2 items-center  hover:cursor-pointer'>
+
+          <NavLink onClick={toggleMenu} to='/' 
+          className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          }>
             <LuHouse className='sm:icon-sm'/>
             Home
-          </a>
-          <a href='' className='flex gap-2 items-center  hover:cursor-pointer'>
-            <LuWorkflow className='sm:icon-sm'/>
-            How It Works ?
-          </a>
-          <a href='' className='flex gap-2 items-center  hover:cursor-pointer'>
+          </NavLink>
+
+          <NavLink onClick={toggleMenu} to='/detection' className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          }>
             <LuScanSearch className='sm:icon-sm'/>
             Detection
-          </a>
-          <a href='' className='flex gap-2 items-center  hover:cursor-pointer'>
+          </NavLink>
+
+          <NavLink onClick={toggleMenu} to='/about-us' className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          }>
             <LuUsers className='sm:icon-sm'/>
             About Us
-          </a>
-          <a href='' className='flex gap-2 items-center  hover:cursor-pointer'>
+          </NavLink>
+
+          <NavLink onClick={toggleMenu} to='/contact-us' className={({ isActive }) =>
+            `flex gap-2 items-center rounded-full px-3 py-2 hover:cursor-pointer hover:bg-secondary/10 text-primary ${
+              isActive ? "bg-[#6FCF97]/20" : ""
+            }`
+          }>
             <LuPhone className='sm:icon-sm'/>
             Contact Us
-          </a>
+          </NavLink>
+
         </div> 
       </div>
     </>
