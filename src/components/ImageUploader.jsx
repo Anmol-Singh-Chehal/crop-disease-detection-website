@@ -55,9 +55,9 @@ export default function ImageUploader() {
     }
 
     return (
-        <div className="space-y-8 px-4 py-10 bg-background-body">
+        <section className="sm:px-4 lg:px-0 bg-background-body w-full flex flex-col justify-center items-center lg:w-2/3">
 
-            <div {...getRootProps()} className={`border-2 border-dashed rounded-3xl bg-white cursor-pointer transition-all duration-300 p-12 
+            <div {...getRootProps()} className={`border-2 border-dashed rounded-3xl bg-white cursor-pointer transition-all duration-300 w-full py-12
             ${isDragActive ? "border-primary bg-primary/5 scale-[1.02]" : "border-gray-300 hover:border-primary"}`}>
 
                 <input {...getInputProps()} />
@@ -67,7 +67,7 @@ export default function ImageUploader() {
                     <LuUpload className="size-10 text-primary"/>
                 </div>
 
-                <h2 className="heading-lg text-primary font-semibold">Drag & Drop Images</h2>
+                <h2 className="text-center heading-lg text-primary font-semibold">Drag & Drop Images</h2>
                 <p className="font-secondary text-secondary">or click to browse</p>
                 <button className="btn-2 outline-0 bg-primary text-white" onClick={open}>Browse Images</button>
                 <p className="text-secondary text-sm">PNG • JPG • JPEG • WEBP</p>
@@ -80,7 +80,7 @@ export default function ImageUploader() {
                 <section className="space-y-4">
                     <div className="flex justify-between items-center">
 
-                        <h3 className="heading-lg text-primary font-semibold">
+                        <h3 className="heading-lg text-primary font-semibold sm:pt-4">
                         Selected Images
                         </h3>
 
@@ -101,7 +101,7 @@ export default function ImageUploader() {
                                             e.stopPropagation();
                                             removeImage(image.id);
                                         }}
-                                className=" absolute top-2 right-2 size-8 rounded-full bg-white/90 backdrop-blur flex justify-center items-center opacity-0 group-hover:opacity-100 transition duration-300 shadow-lg hover:bg-red-500 hover:text-white">
+                                className=" absolute top-2 right-2 size-8 rounded-full bg-white/90 backdrop-blur flex justify-center items-center  transition duration-300 shadow-lg hover:bg-red-500 hover:text-white cursor-pointer">
                                     <LuX className="size-4" />
                                 </button>
 
@@ -130,6 +130,6 @@ export default function ImageUploader() {
             Analyze Image{images.length > 1 ? "s" : ""}
         </button>
         </div> 
-    </div>
+    </section>
 );
 }
