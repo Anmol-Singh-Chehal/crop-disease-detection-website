@@ -19,13 +19,13 @@ import {
 
 export default function ContactUs() {
   return (
-    <main className='flex flex-col justify-center gap-4 items-center bg-background-body pt-28 pb-10 sm:px-4'>
+    <main className='flex flex-col justify-center sm:gap-6 items-center bg-background-body pt-28 pb-10 sm:px-4'>
         <TextUtil wantBeforeContent={true} text={"get in touch"}/>
-        <p className='text-center text-primary sm:text-2xl font-semibold md:heading-xl'>We read every message.</p>
+        <p className='text-center text-primary sm:text-2xl md:text-3xl lg:text-4xl font-semibold md:heading-xl'>We read every message.</p>
         
-        <section className='flex sm:flex-col sm:gap-4 w-full'>
+        <section className='flex sm:flex-col lg:flex-row sm:gap-4 w-full'>
           
-          <div className='bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 transform hover:-translate-y-1 duration-200 ease-in-out'>
+          <div className='bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 transform hover:-translate-y-1 duration-200 ease-in-out w-full'>
             <h2 className='text-primary font-semibold sm:text-lg'>Send a message</h2>
 
             <form action="" className='flex flex-col gap-4'>
@@ -64,7 +64,7 @@ export default function ContactUs() {
             </form>
           </div>
 
-          <div className='bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 w-full transform hover:-translate-y-1 duration-200 ease-in-out'>
+          <div className='bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 w-full transform hover:-translate-y-1 duration-200 ease-in-out h-fit'>
             <div className="flex flex-col gap-6">
               <BenefitCard bg='bg-white' icon={"fa-location-dot"} title={"Office"} desc={"Plot 12, AgriTech Park, Patiala, Punjab 147001, India"}/>
   
@@ -88,7 +88,7 @@ export default function ContactUs() {
                 <FaInstagram className="sm:icon-sm  text-gray-400 group-hover:text-ink"/>
               </a>
             </div>
-            
+
           </div>
         </section>
     </main>

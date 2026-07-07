@@ -1,0 +1,135 @@
+import { useCallback, useEffect, useState } from "react";
+import { useDropzone } from "react-dropzone";
+
+import {
+  LuUpload,
+  LuX,
+  LuScanSearch
+} from "react-icons/lu";
+
+export default function ImageUploader() {
+
+    const [images, setImages] = useState([]);
+
+    const onDrop = useCallback((acceptedFiles) => {
+        const newImages = acceptedFiles.map(file => ({
+            id: crypto.randomUUID(),
+            file,
+            preview: URL.createObjectURL(file)
+        }));
+
+        setImages(prev => [...prev, ...newImages]);
+    }, []);
+
+    const {
+        getRootProps,
+        getInputProps,
+        isDragActive,
+        open
+    } = useDropzone({
+        onDrop,
+        multiple: true,
+        noClick: true,
+        accept: {
+            "image/png": [],
+            "image/jpeg": [],
+            "image/jpg": [],
+            "image/webp": []
+        }
+    });
+
+    useEffect(() => {
+        return () => {
+            images.forEach(img => URL.revokeObjectURL(img.preview));
+        };
+    }, [images]);
+
+    function removeImage(id){
+        setImages(prev=>{
+            const image = prev.find(img=>img.id===id);
+            if(image){
+                URL.revokeObjectURL(image.preview);
+            }
+            return prev.filter(img=>img.id!==id);
+        });
+    }
+
+    return (
+        <div className="space-y-8 px-4 py-10 bg-background-body">
+
+            <div {...getRootProps()} className={`border-2 border-dashed rounded-3xl bg-white cursor-pointer transition-all duration-300 p-12 
+            ${isDragActive ? "border-primary bg-primary/5 scale-[1.02]" : "border-gray-300 hover:border-primary"}`}>
+
+                <input {...getInputProps()} />
+
+                <div className="flex flex-col items-center gap-5">
+                    <div className="size-20 rounded-full bg-primary/10 flex justify-center items-center">
+                    <LuUpload className="size-10 text-primary"/>
+                </div>
+
+                <h2 className="heading-lg text-primary font-semibold">Drag & Drop Images</h2>
+                <p className="font-secondary text-secondary">or click to browse</p>
+                <button className="btn-2 outline-0 bg-primary text-white" onClick={open}>Browse Images</button>
+                <p className="text-secondary text-sm">PNG • JPG • JPEG • WEBP</p>
+            </div>
+
+        </div>  
+        
+        {
+            images.length > 0 && (
+                <section className="space-y-4">
+                    <div className="flex justify-between items-center">
+
+                        <h3 className="heading-lg text-primary font-semibold">
+                        Selected Images
+                        </h3>
+
+                        <span className="font-secondary text-secondary">
+                        {images.length} image{images.length > 1 && "s"}
+                        </span>
+
+                    </div>
+
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    {
+                        images.map(image => (
+                            <div key={image.id} className="group relative overflow-hidden rounded-2xl border border-gray-300 bg-white aspect-square">
+
+                                <img src={image.preview} alt="" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 "/>
+
+                                <button onClick={(e) => {
+                                            e.stopPropagation();
+                                            removeImage(image.id);
+                                        }}
+                                className=" absolute top-2 right-2 size-8 rounded-full bg-white/90 backdrop-blur flex justify-center items-center opacity-0 group-hover:opacity-100 transition duration-300 shadow-lg hover:bg-red-500 hover:text-white">
+                                    <LuX className="size-4" />
+                                </button>
+
+                            </div>
+
+                        ))
+                    }
+                    </div>
+                </section>
+            )
+        }
+
+        <div className="flex justify-end pt-6">
+        <button
+            disabled={images.length === 0}
+            className={`
+            btn-2 w-full gap-4 group
+            ${
+                images.length === 0
+                ? "opacity-50 bg-white text-primary cursor-not-allowed"
+                : "hover:scale-105 active:scale-95"
+            }
+            `}
+        >
+            <LuScanSearch className="text-primary group-hover:text-white sm:icon-sm"/>
+            Analyze Image{images.length > 1 ? "s" : ""}
+        </button>
+        </div> 
+    </div>
+);
+}
