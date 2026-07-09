@@ -6,8 +6,10 @@ import {
   LuX,
   LuScanSearch
 } from "react-icons/lu";
+import { useTheme } from "next-themes";
 
 export default function ImageUploader() {
+    const {theme, setTheme} = useTheme();
 
     const [images, setImages] = useState([]);
 
@@ -57,7 +59,7 @@ export default function ImageUploader() {
     return (
         <section className="sm:px-4 lg:px-0 bg-background-body w-full flex flex-col justify-center items-center lg:w-2/3">
 
-            <div {...getRootProps()} className={`border-2 border-dashed rounded-3xl bg-white cursor-pointer transition-all duration-300 w-full py-12
+            <div {...getRootProps()} className={`border-2 border-dashed rounded-3xl  cursor-pointer transition-all duration-300 w-full py-12 bg-background-body-2
             ${isDragActive ? "border-primary bg-primary/5 scale-[1.02]" : "border-gray-300 hover:border-primary"}`}>
 
                 <input {...getInputProps()} />
@@ -69,7 +71,8 @@ export default function ImageUploader() {
 
                 <h2 className="text-center heading-lg text-primary font-semibold">Drag & Drop Images</h2>
                 <p className="font-secondary text-secondary">or click to browse</p>
-                <button className="btn-2 outline-0 bg-primary text-white" onClick={open}>Browse Images</button>
+                <button className={`btn-2 outline-0  hover:-translate-y-1 ease-in-out duration-200 
+                ${theme == "light" ? "bg-primary text-white" : "bg-background-body text-white"}`} onClick={open}>Browse Images</button>
                 <p className="text-secondary text-sm">PNG • JPG • JPEG • WEBP</p>
             </div>
 
@@ -101,8 +104,9 @@ export default function ImageUploader() {
                                             e.stopPropagation();
                                             removeImage(image.id);
                                         }}
-                                className=" absolute top-2 right-2 size-8 rounded-full bg-white/90 backdrop-blur flex justify-center items-center  transition duration-300 shadow-lg hover:bg-red-500 hover:text-white cursor-pointer">
-                                    <LuX className="size-4" />
+                                className={` absolute top-2 right-2 size-8 rounded-full  backdrop-blur flex justify-center items-center  transition duration-300 shadow-lg hover:bg-red-500 hover:text-white cursor-pointer group  
+                                ${theme == "light" ? "bg-white/90" : "bg-background-body-2"}`}>
+                                    <LuX className={`size-4 ${theme=="light" ? "": "text-primary group-hover:text-white"}`} />
                                 </button>
 
                             </div>
@@ -124,9 +128,12 @@ export default function ImageUploader() {
                 ? "opacity-50 bg-white text-primary cursor-not-allowed"
                 : "hover:scale-105 active:scale-95"
             }
+            ${images.length > 0 ? (theme == "light" ? "bg-white hover:bg-primary" : "bg-background-body-2 hover:bg-primary hover:text-background-body-2") : ""}
             `}
         >
-            <LuScanSearch className="text-primary group-hover:text-white sm:icon-sm"/>
+            <LuScanSearch className={`text-primary  sm:icon-sm ease-in-out duration-500 
+            ${images.length > 0 ? (theme == "light" ? "bg-white group-hover:bg-primary group-hover:text-white" : "group-hover:text-background-body-2") : ""}`}/>
+
             Analyze Image{images.length > 1 ? "s" : ""}
         </button>
         </div> 

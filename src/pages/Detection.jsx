@@ -16,7 +16,7 @@ export default function Detection() {
       <section className='flex flex-col lg:flex-row gap-10 lg:px-10'>
         <ImageUploader/>
 
-        <section class="bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 transform hover:-translate-y-1 duration-200 ease-in-out cursor-pointer sm:mx-4   md:mt-0 w-fit h-fit lg:w-1/3">
+        <section class="bg-background-body-2 border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 transform hover:-translate-y-1 duration-200 ease-in-out cursor-pointer sm:mx-4   md:mt-0 w-fit h-fit lg:w-1/3">
           <h4 className='text-primary font-semibold sm:text-lg flex items-center gap-2'>
             <i className="fa-solid fa-circle-info"></i>
             Tips for a clean scan

@@ -45,13 +45,14 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className="
+        className={`
           fixed top-0 left-0 w-full z-40
           px-6 py-5
-          border-b border-white/20
-          bg-white/20
+          border-b
+          
+          ${ theme=="light" ? "bg-white/20 border-white/20": "border-primary/20" }
           backdrop-blur-2xl
-          backdrop-saturate-150 flex md:px-10">
+          backdrop-saturate-150 flex md:px-10`}>
         
         <div className='flex justify-between items-center w-full'>
           <div className="flex justify-center items-center gap-1">
@@ -86,12 +87,12 @@ export default function Navbar() {
         </div>
 
         <div className='sm:flex gap-3 items-center'>
-          <button className='group size-8 md:size-10 rounded-full hover:cursor-pointer outline-1 outline-gray-400 bg-gray-100 flex items-center justify-center hover:outline-0 hover:bg-primary hover:outline-primary md:ml-6'
+          <button className={`group size-8 md:size-10 rounded-full hover:cursor-pointer outline-1  flex items-center justify-center hover:outline-0  md:ml-6 ${theme == "light" ? "outline-gray-400 bg-gray-100 hover:bg-primary hover:outline-primary" : "outline-primary hover:bg-primary"}`}
           onClick={()=>{
             (theme=="light") ? setTheme("dark") : setTheme("light");
           }}>
             { 
-            theme == "light" ? <LuMoon className='text-primary sm:icon-sm group-hover:text-white'/> : <LuSun className='sm:icon-sm md:icon-md text-primary group-hover:text-white'/>
+            theme == "light" ? <LuMoon className='text-primary sm:icon-sm group-hover:text-white'/> : <LuSun className='sm:icon-sm md:icon-md text-primary group-hover:text-background-body'/>
             }
           </button>
           <LuMenu className="sm:icon-md md:hidden hover:cursor-pointer" onClick={toggleMenu}/>
@@ -105,13 +106,13 @@ export default function Navbar() {
           border
           fixed right-0 top-0
           h-full w-1/2
-          border-b border-white/20
-          bg-white/20
+          border-b 
           backdrop-blur-2xl
           backdrop-saturate-150
           z-50
           transition-transform duration-300 ease-in-out
           ${menuOpen ? "translate-x-0" : "translate-x-full"}
+          ${theme == "light" ? "border-white/20 bg-white/20" : "border-primary/20"}
         `}
       >
         <div>

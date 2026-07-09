@@ -19,15 +19,21 @@
   --color-secondary: #5B6A5F;
   --color-muted: #C98B2B;
   --color-background-body: #F3EFE3;
+  --color-background-body-2: #FFFFFF; 
   --color-ink: #3C260A;
 }
 
 .dark{
-  --color-primary: #16302A;
-  --color-secondary: #5B6A5F;
-  --color-muted: #B87A20;
-  --color-background: #F3EFE3;
-  --color-ink: #3C260A;
+  --color-primary:#A8D5A0;
+  --color-secondary: #9ca7a0;
+  --color-background-body:#101C17;
+  --color-background-body-2: #1C2C25; 
+
+  --paper:#16241F;
+  --paper-2:#1C2C25;
+  --ink:#EDE8D9;
+  --ink-soft:#A9B6AC;
+  --line:#2C3D34;
 }
 
 @layer base {
@@ -48,7 +54,7 @@
     @apply font-secondary font-semibold rounded-full bg-muted text-ink sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer sm:text-sm
   }
   .btn-2{
-    @apply font-secondary font-semibold rounded-full bg-background-body text-primary sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer outline-1 outline-primary sm:text-sm hover:bg-primary hover:text-white transition duration-500 ease-in-out
+    @apply font-secondary font-semibold rounded-full bg-background-body text-primary sm:px-6 sm:py-4 flex items-center justify-center cursor-pointer outline-1 outline-primary sm:text-sm  hover:bg-primary hover:text-white transition duration-500 ease-in-out
   }
   .line{
     flex:1;

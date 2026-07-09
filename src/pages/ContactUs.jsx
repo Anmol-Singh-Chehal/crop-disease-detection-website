@@ -25,21 +25,22 @@ export default function ContactUs() {
         
         <section className='flex sm:flex-col lg:flex-row sm:gap-4 w-full'>
           
-          <div className='bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 transform hover:-translate-y-1 duration-200 ease-in-out w-full'>
+          <div className='bg-background-body-2 border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-primary  transform hover:-translate-y-1 duration-200 ease-in-out w-full'>
             <h2 className='text-primary font-semibold sm:text-lg'>Send a message</h2>
 
             <form action="" className='flex flex-col gap-4'>
               <FieldGroup>
                 <Field>
                   <FieldLabel htmlFor="fieldgroup-name" className={"font-secondary font-semibold text-primary"}>Name</FieldLabel>
-                  <Input id="fieldgroup-name" className={"h-12"}/>
+                  <Input id="fieldgroup-name" className={"focus:ring-primary text-gray-300 font-secondary"}/>
                 </Field>
 
                 <Field>
                   <FieldLabel htmlFor="fieldgroup-email" className={"font-secondary font-semibold text-primary"}>Email</FieldLabel>
                   <Input
                     id="fieldgroup-email"
-                    type="email"/>
+                    type="email"
+                    className={"focus:ring-primary text-gray-300 font-secondary"}/>
                   <FieldDescription className={"font-secondary font-semibold text-primary sm:text-[12px]"}>
                     We&apos;ll send updates to this address.
                   </FieldDescription>
@@ -47,12 +48,12 @@ export default function ContactUs() {
 
                 <Field>
                   <FieldLabel htmlFor="fieldgroup-subject" className={"font-secondary font-semibold text-primary"}>Subject</FieldLabel>
-                  <Input id="fieldgroup-subject" className={"h-12"}/>
+                  <Input id="fieldgroup-subject" className={"focus:ring-primary text-gray-300 font-secondary"}/>
                 </Field>
 
                 <Field>
                   <FieldLabel htmlFor="fieldgroup-message" className={"font-secondary font-semibold text-primary"}>Message</FieldLabel>
-                  <Textarea id="fieldgroup-message"/>
+                  <Textarea id="fieldgroup-message" className={"focus:ring-primary text-gray-300 font-secondary"}/>
                 </Field>
 
               </FieldGroup>
@@ -64,16 +65,16 @@ export default function ContactUs() {
             </form>
           </div>
 
-          <div className='bg-white border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 w-full transform hover:-translate-y-1 duration-200 ease-in-out h-fit'>
+          <div className='bg-background-body-2 border border-gray-300 rounded-xl py-6 px-6 flex flex-col gap-3 hover:border-gray-400 w-full transform hover:-translate-y-1 duration-200 ease-in-out h-fit'>
             <div className="flex flex-col gap-6">
-              <BenefitCard bg='bg-white' icon={"fa-location-dot"} title={"Office"} desc={"Plot 12, AgriTech Park, Patiala, Punjab 147001, India"}/>
+              <BenefitCard bg='bg-background-body-2' icon={"fa-location-dot"} title={"Office"} desc={"Plot 12, AgriTech Park, Patiala, Punjab 147001, India"}/>
   
-              <BenefitCard bg='bg-white' icon={"fa-phone"} title={"Phone"} desc={"+91 98765 43210"}/>
+              <BenefitCard bg='bg-background-body-2' icon={"fa-phone"} title={"Phone"} desc={"+91 98765 43210"}/>
   
-              <BenefitCard bg='bg-white' icon={"fa-envelope"} title={"Email"} desc={"hello@agrisense.example"}/>
+              <BenefitCard bg='bg-background-body-2' icon={"fa-envelope"} title={"Email"} desc={"hello@agrisense.example"}/>
             </div>
 
-            <Divider bg='bg-white' padding='py-2'/>
+            <Divider bg='bg-background-body-2' padding='py-2'/>
 
             <div className='flex gap-2'>
               <a href='' className='outline-1 outline-gray-400 rounded-full sm:icon-lg flex justify-center items-center hover:bg-muted hover:outline-muted group cursor-pointer duration-200 ease-in-out'>

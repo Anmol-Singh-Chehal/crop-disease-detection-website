@@ -9,8 +9,10 @@ import StepCard from '../components/StepCard'
 import BenefitCard from '../components/BenefitCard'
 import cropCover from "../assets/cropCover.avif"
 import FAQList from '@/components/FAQList'
+import { useTheme } from 'next-themes'
 
 export default function Home() {
+  const { theme, setTheme } = useTheme();
 
   return (
     <main className='pt-18'>
@@ -34,7 +36,7 @@ export default function Home() {
               Upload Image
             </button>
 
-            <button className='btn-2'>Learn More</button>
+            <button className={`btn-2 ${theme=="light" ? "": "hover:bg-primary hover:text-background-body"}`}>Learn More</button>
           </div>
 
           <section className='flex flex-wrap gap-8 pt-6'>
@@ -75,7 +77,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className='flex justify-center flex-col items-center gap-4 sm:px-4 lg:px-10 py-10'>
+      <section className='flex justify-center flex-col items-center gap-4 sm:px-4 lg:px-10 py-10 bg-background-body-2'>
 
         <TextUtil wantBeforeContent={true} text={"how it works ?"}/>
         <p className='text-center text-primary sm:text-2xl font-semibold md:heading-xl'>Three steps, one field report.</p>
@@ -109,7 +111,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className='flex flex-col justify-center gap-4 items-center py-10'>
+      <section className='flex flex-col justify-center gap-4 items-center py-10 bg-background-body-2'>
         <TextUtil wantBeforeContent={true} text={"quick answers"}/>
         <p className='text-left text-primary sm:text-2xl font-semibold md:heading-xl'>Frequently asked questions.</p>
 
@@ -125,7 +127,7 @@ export default function Home() {
           "You can queue photos offline; they'll analyze automatically once your connection returns."
         ]}/>
 
-        <button className='btn-2 gap-2 outline-0 bg-white hover:bg-primary'>
+        <button className={`btn-2 gap-2 outline-0 bg-background-body-2 ${theme == "light" ? "hover:bg-primary" : "hover:bg-background-body"}`}>
           View all FAQs
           <LuArrowUp className='sm:icon-sm rotate-90'/>
         </button>
