@@ -67,7 +67,7 @@ export default function LogIn() {
 
               <div className="flex justify-end">
                 <NavLink
-                  to="/signup"
+                  to="/forgot-password"
                   className="text-muted font-semibold font-secondary hover:underline sm:text-sm"
                 >
                   Forgot password?
