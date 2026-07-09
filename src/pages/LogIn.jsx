@@ -17,6 +17,7 @@ import { useState } from 'react'
 import loginCover from "../assets/loginCover.avif"
 
 export default function LogIn() {
+  const {theme, setTheme} = useTheme();
   const [ showPassword, setShowPassword ] = useState(false);
 
   return (
@@ -29,7 +30,7 @@ export default function LogIn() {
             className="absolute inset-0 w-full h-full object-cover"
         />
 
-        <div className="absolute inset-0 bg-linear-to-b from-background-body/40 via-background-body/70 to-background-body" />
+        <div className={`absolute inset-0 bg-linear-to-b ${theme == "light" ? "from-primary/40 via-primary/70 to-primary" : "from-background-body/40 via-background-body/70 to-background-body"}`} />
       </section>
 
       <section className='flex flex-col gap-6 py-10 sm:px-4 lg:px-10 bg-background-body lg:w-1/2'>
