@@ -10,6 +10,7 @@ import AboutUs from './pages/AboutUs'
 import LogIn from './pages/LogIn'
 import SignUp from './pages/SignUp'
 import ForgotPassword from './pages/ForgotPassword'
+import { VerifyCode } from './pages/VerifyCode'
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
         <Route path='/login' element={<LogIn/>}/>
         <Route path='/signup' element={<SignUp/>}/>
         <Route path='/forgot-password' element={<ForgotPassword/>}/>
+        <Route path='/verify-code' element={<VerifyCode/>}/>
       </Routes>
 
       <Footer/>
