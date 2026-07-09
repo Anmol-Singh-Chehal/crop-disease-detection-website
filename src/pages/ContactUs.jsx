@@ -31,29 +31,29 @@ export default function ContactUs() {
             <form action="" className='flex flex-col gap-4'>
               <FieldGroup>
                 <Field>
-                  <FieldLabel htmlFor="fieldgroup-name" className={"font-secondary font-semibold text-primary"}>Name</FieldLabel>
-                  <Input id="fieldgroup-name" className={"focus:ring-primary text-gray-300 font-secondary"}/>
+                  <FieldLabel htmlFor="fieldgroup-name">Name</FieldLabel>
+                  <Input id="fieldgroup-name" />
                 </Field>
 
                 <Field>
-                  <FieldLabel htmlFor="fieldgroup-email" className={"font-secondary font-semibold text-primary"}>Email</FieldLabel>
+                  <FieldLabel htmlFor="fieldgroup-email">Email</FieldLabel>
                   <Input
                     id="fieldgroup-email"
                     type="email"
-                    className={"focus:ring-primary text-gray-300 font-secondary"}/>
+                    />
                   <FieldDescription className={"font-secondary font-semibold text-primary sm:text-[12px]"}>
                     We&apos;ll send updates to this address.
                   </FieldDescription>
                 </Field>
 
                 <Field>
-                  <FieldLabel htmlFor="fieldgroup-subject" className={"font-secondary font-semibold text-primary"}>Subject</FieldLabel>
-                  <Input id="fieldgroup-subject" className={"focus:ring-primary text-gray-300 font-secondary"}/>
+                  <FieldLabel htmlFor="fieldgroup-subject">Subject</FieldLabel>
+                  <Input id="fieldgroup-subject" />
                 </Field>
 
                 <Field>
-                  <FieldLabel htmlFor="fieldgroup-message" className={"font-secondary font-semibold text-primary"}>Message</FieldLabel>
-                  <Textarea id="fieldgroup-message" className={"focus:ring-primary text-gray-300 font-secondary"}/>
+                  <FieldLabel htmlFor="fieldgroup-message">Message</FieldLabel>
+                  <Textarea id="fieldgroup-message"/>
                 </Field>
 
               </FieldGroup>

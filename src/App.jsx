@@ -7,6 +7,9 @@ import Detection from './pages/Detection'
 import { Route, Routes } from 'react-router-dom'
 import Home from './pages/Home'
 import AboutUs from './pages/AboutUs'
+import LogIn from './pages/LogIn'
+import SignUp from './pages/SignUp'
+import ForgotPassword from './pages/ForgotPassword'
 
 export default function App() {
   return (
@@ -18,6 +21,9 @@ export default function App() {
         <Route path='/detection' element={<Detection/>}/>
         <Route path='/about-us' element={<AboutUs/>}/>
         <Route path='/contact-us' element={<ContactUs/>}/>
+        <Route path='/login' element={<LogIn/>}/>
+        <Route path='/signup' element={<SignUp/>}/>
+        <Route path='/forgot-password' element={<ForgotPassword/>}/>
       </Routes>
 
       <Footer/>
