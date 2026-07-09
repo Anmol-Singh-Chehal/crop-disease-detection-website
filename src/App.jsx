@@ -11,6 +11,7 @@ import LogIn from './pages/LogIn'
 import SignUp from './pages/SignUp'
 import ForgotPassword from './pages/ForgotPassword'
 import { VerifyCode } from './pages/VerifyCode'
+import ResetPassword from './pages/ResetPassword'
 
 export default function App() {
   return (
@@ -26,6 +27,7 @@ export default function App() {
         <Route path='/signup' element={<SignUp/>}/>
         <Route path='/forgot-password' element={<ForgotPassword/>}/>
         <Route path='/verify-code' element={<VerifyCode/>}/>
+        <Route path='/reset-password' element={<ResetPassword/>}/>
       </Routes>
 
       <Footer/>

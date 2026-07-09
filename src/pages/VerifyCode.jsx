@@ -24,7 +24,7 @@ export function VerifyCode() {
   const navigate = useNavigate();
 
   return (
-    <main className="min-h-screen pt-18 md:pt-20 flex flex-col lg:flex-row"> 
+    <main className="lg:min-h-screen pt-18 md:pt-20 flex flex-col lg:flex-row"> 
       
       <section className="relative h-20 lg:h-auto lg:flex-1 lg:w-1/2 overflow-hidden">
         <img

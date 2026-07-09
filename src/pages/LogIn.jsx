@@ -33,9 +33,9 @@ export default function LogIn() {
         <div className={`absolute inset-0 bg-linear-to-b ${theme == "light" ? "from-primary/40 via-primary/70 to-primary" : "from-background-body/40 via-background-body/70 to-background-body"}`} />
       </section>
 
-      <section className='flex flex-col gap-6 py-10 sm:px-4 lg:px-10 bg-background-body lg:w-1/2'>
+      <section className='flex flex-col gap-6 py-10 sm:px-4 lg:px-10 bg-background-body lg:w-1/2 justify-center items-center'>
 
-        <div className='flex flex-col gap-2'>
+        <div className='flex flex-col gap-2 w-full'>
           <TextUtil wantBeforeContent={true} text={"welcome back"}/>
             <h2 className='text-left text-primary sm:text-2xl md:text-3xl lg:text-4xl font-semibold md:heading-xl'>Log in to AgriSense</h2>
             <div className='flex gap-2'>
@@ -44,7 +44,7 @@ export default function LogIn() {
             </div>
         </div>
 
-        <form action="" className='bg-background-body flex flex-col gap-4'>
+        <form action="" className='bg-background-body flex flex-col gap-4 w-full'>
           <FieldGroup className='flex flex-col gap-4'>
 
             <Field>
@@ -83,13 +83,13 @@ export default function LogIn() {
           </button>
         </form>
 
-        <div className={`flex justify-center items-center gap-4    bg-background-body`}>
+        <div className={`flex justify-center items-center gap-4    bg-background-body w-full`}>
           <div className="flex-1 h-px bg-[linear-gradient(to_right,#5b6a5f,transparent)]"></div>
           <p className='text-left text-secondary font-secondary sm:heading-sm'>or continue with</p>
           <div className="flex-1 h-px bg-[linear-gradient(to_left,#5b6a5f,transparent)]"></div>
         </div>
 
-        <div className='flex gap-4 justify-center items-center bg-background-body pb-10'>
+        <div className='flex gap-4 justify-center items-center bg-background-body pb-10 w-full'>
 
           <div className='flex justify-center items-center gap-2 bg-background-body outline-1 outline-gray-300 sm:py-2 text-primary rounded-md hover:outline-primary hover:bg-background-body-2 group cursor-pointer w-full'>
             <img src={googleIcon} alt="google-icon" className='sm:icon-sm cursor-pointer'/>
