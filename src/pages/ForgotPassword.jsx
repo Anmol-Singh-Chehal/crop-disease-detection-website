@@ -59,11 +59,6 @@ export default function ForgotPassword() {
           </button>
         </form>
 
-        <button onClick={()=>navigate("/login")} className={`btn-2 self-center w-fit gap-2 outline-0 ${theme == "light" ? "hover:bg-primary" : "hover:bg-background-body-2"}`}>
-          <LuArrowLeft className='sm:icon-sm'/>
-          Back to log in
-        </button>
-
       </section>
 
     </main>

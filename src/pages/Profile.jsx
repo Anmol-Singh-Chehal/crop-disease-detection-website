@@ -6,6 +6,7 @@ import {
   Palette,
   ScanSearch,
   Pencil,
+  Lock
 } from "lucide-react";
 
 import greenUserImage from "../assets/userGreen.png";
@@ -29,7 +30,7 @@ export default function Profile() {
       
       <section className="mx-auto max-w-4xl rounded-2xl border border-primary/10 bg-background shadow-xl overflow-hidden">
 
-        <section className="relative h-60 overflow-hidden">
+        <section className="relative sm:h-40 md:h-60 overflow-hidden">
           <img
               src={cover}
               alt="login-cover-image"
@@ -59,10 +60,17 @@ export default function Profile() {
               </div>
             </div>
 
-            <button onClick={()=>navigate("/edit-profile")} className="btn-1 gap-2">
+            <div className="flex gap-4">
+              <button onClick={()=>navigate("/edit-profile")} className="btn-1 gap-2">
               <Pencil size={18} />
-              Edit Profile
-            </button>
+                Edit Profile
+              </button>
+
+              <button onClick={()=>navigate("/forgot-password")} className="btn-2 gap-2 text-primary hover:bg-background-body-2">
+              <Lock size={18} />
+                Reset Password
+              </button>
+            </div>
           </div>
 
           {/* Details */}

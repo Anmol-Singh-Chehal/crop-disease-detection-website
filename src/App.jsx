@@ -14,7 +14,6 @@ import { VerifyCode } from './pages/VerifyCode'
 import ResetPassword from './pages/ResetPassword'
 import Profile from './pages/Profile'
 import PredictionHistory from './pages/PredictionHistory'
-import Settings from './pages/Settings'
 import EditProfile from './pages/EditProfile'
 
 export default function App() {
@@ -35,7 +34,6 @@ export default function App() {
         <Route path='/reset-password' element={<ResetPassword/>}/>
         <Route path='/profile' element={<Profile/>}/>
         <Route path='/prediction-history' element={<PredictionHistory/>}/>
-        <Route path='/settings' element={<Settings/>}/>
         <Route path='/edit-profile' element={<EditProfile/>}/>
       </Routes>
 
