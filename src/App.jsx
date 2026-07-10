@@ -12,6 +12,9 @@ import SignUp from './pages/SignUp'
 import ForgotPassword from './pages/ForgotPassword'
 import { VerifyCode } from './pages/VerifyCode'
 import ResetPassword from './pages/ResetPassword'
+import Profile from './pages/Profile'
+import PredictionHistory from './pages/PredictionHistory'
+import Settings from './pages/Settings'
 
 export default function App() {
   return (
@@ -23,11 +26,15 @@ export default function App() {
         <Route path='/detection' element={<Detection/>}/>
         <Route path='/about-us' element={<AboutUs/>}/>
         <Route path='/contact-us' element={<ContactUs/>}/>
+
         <Route path='/login' element={<LogIn/>}/>
         <Route path='/signup' element={<SignUp/>}/>
         <Route path='/forgot-password' element={<ForgotPassword/>}/>
         <Route path='/verify-code' element={<VerifyCode/>}/>
         <Route path='/reset-password' element={<ResetPassword/>}/>
+        <Route path='/profile' element={<Profile/>}/>
+        <Route path='/prediction-history' element={<PredictionHistory/>}/>
+        <Route path='/settings' element={<Settings/>}/>
       </Routes>
 
       <Footer/>

@@ -15,6 +15,25 @@ import {
 import { useState, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { NavLink } from 'react-router-dom';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuGroup,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
+import { Avatar, AvatarImage } from '../components/ui/avatar'
+import greenUserImage from "../assets/userGreen.png"
+import {
+  User,
+  History,
+  Settings,
+  LogOut,
+  ChevronDown,
+  UserCircle2,
+} from "lucide-react";
 
 export default function Navbar() {
   const { theme, setTheme } = useTheme();
@@ -88,13 +107,14 @@ export default function Navbar() {
           </div>
         </div>
 
-        <div className='shrink-0 md:flex md:gap-2 items-center justify-center'>
-          <button className='h-fit w-fit shrink-0 btn-2 hover:text-background-body-2 sm:px-4 sm:py-2 sm:text-[12px] sm:font-bold md:font-semibold md:heading-sm' onClick={()=>navigate("/login")}>Log In</button>
+        <div className='shrink-0 md:flex md:gap-2 sm:flex items-center justify-center'>
+          {/* <button className='h-fit w-fit shrink-0 btn-2 hover:text-background-body-2 sm:px-4 sm:py-2 sm:text-[12px] sm:font-bold md:font-semibold md:heading-sm' onClick={()=>navigate("/login")}>Log In</button> */}
 
           <button className='h-fit w-fit shrink-0 btn-1 shadow-muted shadow-[0_10px_24px_-10px_rgba(201,138,43,0.45)] hover:-translate-y-1 ease-in-out duration-300 hover:text-white  sm:px-4 sm:py-2.5 sm:text-[12px] sm:font-bold md:font-semibold md:heading-sm sm:hidden md:flex' onClick={()=>navigate("/signup")}>Sign Up</button>
         </div>
 
-        <div className='sm:flex gap-3 items-center'>
+        <div className='sm:flex gap-3 sm:justify-center sm:items-center'>
+
           <button className={`group size-8 md:size-10 rounded-full hover:cursor-pointer outline-1  flex items-center justify-center hover:outline-0 ${theme == "light" ? "outline-primary bg-background-body hover:bg-primary hover:outline-primary" : "outline-primary bg-background-body hover:bg-primary"}`}
           onClick={()=>{
             (theme=="light") ? setTheme("dark") : setTheme("light");
@@ -103,7 +123,54 @@ export default function Navbar() {
             theme == "light" ? <LuMoon className='text-primary sm:icon-sm group-hover:text-white'/> : <LuSun className='sm:icon-sm md:icon-md text-primary group-hover:text-background-body'/>
             }
           </button>
-          <LuMenu className="sm:icon-md lg:hidden hover:cursor-pointer text-primary" onClick={toggleMenu}/>
+
+          <div className=''>
+            <DropdownMenu>
+              <DropdownMenuTrigger>
+                <button className="flex items-center gap-2 cursor-pointer py-1">
+                  <Avatar className="sm:size-8 md:size-10">
+                    <AvatarImage src={greenUserImage} />
+                  </Avatar>
+
+                  <ChevronDown className="size-4 text-primary" />
+                </button>
+              </DropdownMenuTrigger>
+
+              <DropdownMenuContent className="w-45 bg-background-body-2/60   backdrop-blur-xl shadow-2xl">
+                <DropdownMenuGroup>
+                  <DropdownMenuLabel className="flex items-center gap-2">
+                    <UserCircle2 className="size-4" />
+                    My Account
+                  </DropdownMenuLabel>
+
+                  <DropdownMenuItem onClick={()=>navigate("/profile")}>
+                    <User className="mr-2 size-4" />
+                    Profile
+                  </DropdownMenuItem>
+
+                  <DropdownMenuItem onClick={()=>navigate("/prediction-history")}>
+                    <History className="mr-2 size-4" />
+                    Prediction History
+                  </DropdownMenuItem>
+
+                  <DropdownMenuItem onClick={()=>navigate("/settings")}>
+                    <Settings className="mr-2 size-4" />
+                    Settings
+                  </DropdownMenuItem>
+                </DropdownMenuGroup>
+
+                <DropdownMenuSeparator />
+
+                <DropdownMenuItem onClick={()=>navigate("/signout")} className="hover:bg-red-600/20">
+                  <LogOut className="mr-2 size-4" />
+                  Sign Out
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          </div>
+
+          <LuMenu className="sm:size-8 md:size-10 lg:hidden hover:cursor-pointer text-primary" onClick={toggleMenu}/>
+
         </div>
 
       </nav>
@@ -130,7 +197,7 @@ export default function Navbar() {
               <NavLink to="/" className="sm:heading-md  text-primary">AgriSense</NavLink>
             </div>
 
-            <LuX className='sm:icon-sm hover:cursor-pointer text-primary' onClick={toggleMenu}/>
+            <LuX className='sm:size-8 md:size-10 hover:cursor-pointer text-primary' onClick={toggleMenu}/>
           </div>
         </div>    
 
