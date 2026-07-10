@@ -14,7 +14,7 @@ import { useTheme } from 'next-themes'
 import googleIcon from "../assets/googleIcon.png"
 import facebookIcon from "../assets/facebookIcon.png"
 import { useState } from 'react'
-import loginCover from "../assets/loginCover.avif"
+import cover from "../assets/cover.avif"
 
 export default function LogIn() {
   const {theme, setTheme} = useTheme();
@@ -25,7 +25,7 @@ export default function LogIn() {
       
       <section className="relative h-20 lg:h-auto lg:flex-1 lg:w-1/2 overflow-hidden">
         <img
-            src={loginCover}
+            src={cover}
             alt="login-cover-image"
             className="absolute inset-0 w-full h-full object-cover"
         />

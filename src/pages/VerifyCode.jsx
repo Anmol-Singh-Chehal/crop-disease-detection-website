@@ -5,7 +5,7 @@ import {
 } from "@/components/ui/input-otp"
 import TextUtil from "@/components/TextUtil";
 import { useTheme } from "next-themes";
-import loginCover from "../assets/loginCover.avif"
+import cover from "../assets/cover.avif"
 import { useNavigate } from "react-router-dom";
 
 {/* <InputOTP maxLength={6} defaultValue="123456">
@@ -28,7 +28,7 @@ export function VerifyCode() {
       
       <section className="relative h-20 lg:h-auto lg:flex-1 lg:w-1/2 overflow-hidden">
         <img
-            src={loginCover}
+            src={cover}
             alt="login-cover-image"
             className="absolute inset-0 w-full h-full object-cover"
         />
