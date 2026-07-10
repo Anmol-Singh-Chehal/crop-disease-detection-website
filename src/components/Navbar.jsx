@@ -153,10 +153,6 @@ export default function Navbar() {
                     Prediction History
                   </DropdownMenuItem>
 
-                  <DropdownMenuItem onClick={()=>navigate("/settings")}>
-                    <Settings className="mr-2 size-4" />
-                    Settings
-                  </DropdownMenuItem>
                 </DropdownMenuGroup>
 
                 <DropdownMenuSeparator />

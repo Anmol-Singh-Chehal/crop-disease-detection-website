@@ -26,7 +26,7 @@ export default function Profile() {
   };
 
   return (
-    <main className="min-h-screen bg-background-body px-4 py-10 lg:px-20">
+    <main className="min-h-screen mt-21 md:mt-23 bg-background-body px-4 py-10 lg:px-20">
       
       <section className="mx-auto max-w-4xl rounded-2xl border border-primary/10 bg-background shadow-xl overflow-hidden">
 
@@ -60,15 +60,16 @@ export default function Profile() {
               </div>
             </div>
 
-            <div className="flex gap-4">
-              <button onClick={()=>navigate("/edit-profile")} className="btn-1 gap-2">
-              <Pencil size={18} />
-                Edit Profile
+            <div className="flex sm:flex-col md:flex-row items-center justify-center gap-4">
+
+              <button className='h-fit w-fit shrink-0 btn-2 hover:text-background-body-2 sm:px-4 sm:py-2 sm:text-[12px] sm:font-bold md:font-semibold md:heading-sm justify-center items-center gap-2' onClick={()=>navigate("/forgot-password")}>
+                <Lock size={18} />
+                Reset Password
               </button>
 
-              <button onClick={()=>navigate("/forgot-password")} className="btn-2 gap-2 text-primary hover:bg-background-body-2">
-              <Lock size={18} />
-                Reset Password
+              <button className='h-fit w-fit shrink-0 btn-1 shadow-muted shadow-[0_10px_24px_-10px_rgba(201,138,43,0.45)] hover:-translate-y-1 ease-in-out duration-300 hover:text-white  sm:px-4 sm:py-2.5 sm:text-[12px] sm:font-bold md:font-semibold md:heading-sm md:flex justify-center items-center gap-2' onClick={()=>navigate("/edit-profile")}>
+                <Pencil size={18} />
+                Edit Profile
               </button>
             </div>
           </div>
