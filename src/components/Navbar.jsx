@@ -170,7 +170,6 @@ export default function Navbar() {
           </div>
 
           <LuMenu className="sm:size-8 md:size-10 lg:hidden hover:cursor-pointer text-primary" onClick={toggleMenu}/>
-
         </div>
 
       </nav>
