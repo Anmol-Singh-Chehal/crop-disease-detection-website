@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <main className='pt-18'>
 
-      <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-10 bg-background-body sm:px-4 lg:px-10'>
+      <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-10 bg-background-body sm:px-4 lg:px-10 pt-14'>
 
         <div className='flex flex-col gap-4 py-10 lg:w-1/2'>
           

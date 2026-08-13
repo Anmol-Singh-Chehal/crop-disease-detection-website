@@ -8,7 +8,7 @@ import personImage from "../assets/person.avif"
 export default function AboutUs() {
 
   return (
-    <main className='md:pt-20 sm:pt-18'>
+    <main className='md:pt-23 sm:pt-18'>
 
       <section className='flex items-center sm:flex-col md:flex-col lg:flex-row gap-10 bg-background-body sm:px-4 lg:px-10 sm:py-10'>
 
