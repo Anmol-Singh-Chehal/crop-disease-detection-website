@@ -161,6 +161,10 @@ export default function Detection() {
                 {cropSelection.rice}
               </option>
 
+              <option value="eggplant">
+                {cropSelection.eggplant}
+              </option>
+
             </select>
 
 
