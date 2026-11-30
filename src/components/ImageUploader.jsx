@@ -204,10 +204,11 @@ export default function ImageUploader({ cropType }) {
 
         try {
 
-            const endpoint =
-                cropType === "maize"
-                    ? "http://localhost:8000/predict/maize"
-                    : "https://crop-detection-models.onrender.com/predict/rice"
+            const endpoint = {
+                maize: "https://crop-detection-models.onrender.com/predict/maize",
+                rice: "https://crop-detection-models.onrender.com/predict/rice",
+                eggplant: "https://crop-detection-models.onrender.com/predict/eggplant"
+            }[cropType];
 
             const results = [];
 
