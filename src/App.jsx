@@ -15,6 +15,7 @@ import ResetPassword from './pages/ResetPassword'
 import Profile from './pages/Profile'
 import PredictionHistory from './pages/PredictionHistory'
 import EditProfile from './pages/EditProfile'
+import Results from './pages/Results'
 
 export default function App() {
   return (
@@ -26,6 +27,7 @@ export default function App() {
         <Route path='/detection' element={<Detection/>}/>
         <Route path='/about-us' element={<AboutUs/>}/>
         <Route path='/contact-us' element={<ContactUs/>}/>
+        <Route path="/results" element={<Results/>}/>
 
         <Route path='/login' element={<LogIn/>}/>
         <Route path='/signup' element={<SignUp/>}/>
