@@ -1884,6 +1884,204 @@ export default function Results() {
                                     </div>
 
 
+                                    {/* GRAD-CAM SHOWCASE */}
+
+                                    {result.gradcam && (
+                                        <section
+                                            className="
+                                                p-6
+                                                md:p-10
+                                                border-t
+                                                border-gray-300
+                                                space-y-6
+                                            "
+                                        >
+                                            {/* HEADER */}
+
+                                            <div className="flex flex-col gap-2">
+                                                <div className="flex items-center gap-2">
+                                                    <LuEye className="size-6 text-primary" />
+
+                                                    <h3 className="
+                                                        text-primary
+                                                        text-xl
+                                                        md:text-2xl
+                                                        font-semibold
+                                                    ">
+                                                        Grad-CAM Visualization
+                                                    </h3>
+                                                </div>
+
+                                                <p className="
+                                                    text-secondary
+                                                    font-secondary
+                                                    text-sm
+                                                    leading-6
+                                                    max-w-3xl
+                                                ">
+                                                    Explore the image regions that contributed
+                                                    to the model's disease prediction using
+                                                    Gradient-weighted Class Activation Mapping.
+                                                </p>
+                                            </div>
+
+                                            {/* IMAGE COMPARISON */}
+
+                                            <div className="
+                                                grid
+                                                md:grid-cols-2
+                                                gap-6
+                                            ">
+
+                                                {/* ORIGINAL IMAGE */}
+
+                                                <div className="
+                                                    rounded-2xl
+                                                    overflow-hidden
+                                                    border
+                                                    border-gray-300
+                                                    bg-background-body
+                                                ">
+                                                    <div className="
+                                                        px-4
+                                                        py-3
+                                                        border-b
+                                                        border-gray-300
+                                                    ">
+                                                        <h4 className="
+                                                            text-primary
+                                                            font-semibold
+                                                        ">
+                                                            Original Image
+                                                        </h4>
+
+                                                        <p className="
+                                                            text-secondary
+                                                            text-xs
+                                                            font-secondary
+                                                            mt-1
+                                                        ">
+                                                            Uploaded leaf image
+                                                        </p>
+                                                    </div>
+
+                                                    <div className="
+                                                        aspect-square
+                                                        bg-black/5
+                                                    ">
+                                                        <img
+                                                            src={result.preview}
+                                                            alt="Original uploaded leaf"
+                                                            className="
+                                                                w-full
+                                                                h-full
+                                                                object-contain
+                                                            "
+                                                        />
+                                                    </div>
+                                                </div>
+
+                                                {/* GRAD-CAM IMAGE */}
+
+                                                <div className="
+                                                    rounded-2xl
+                                                    overflow-hidden
+                                                    border
+                                                    border-gray-300
+                                                    bg-background-body
+                                                ">
+                                                    <div className="
+                                                        px-4
+                                                        py-3
+                                                        border-b
+                                                        border-gray-300
+                                                    ">
+                                                        <h4 className="
+                                                            text-primary
+                                                            font-semibold
+                                                        ">
+                                                            Grad-CAM Heatmap
+                                                        </h4>
+
+                                                        <p className="
+                                                            text-secondary
+                                                            text-xs
+                                                            font-secondary
+                                                            mt-1
+                                                        ">
+                                                            Model attention visualization
+                                                        </p>
+                                                    </div>
+
+                                                    <div className="
+                                                        aspect-square
+                                                        bg-black/5
+                                                    ">
+                                                        <img
+                                                            src={result.gradcam}
+                                                            alt={`Grad-CAM visualization for ${result.disease}`}
+                                                            className="
+                                                                w-full
+                                                                h-full
+                                                                object-contain
+                                                            "
+                                                        />
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                            {/* EXPLANATION */}
+
+                                            <div className="
+                                                rounded-2xl
+                                                border
+                                                border-gray-300
+                                                p-5
+                                                flex
+                                                gap-3
+                                            ">
+                                                <LuInfo className="
+                                                    size-5
+                                                    shrink-0
+                                                    text-primary
+                                                    mt-0.5
+                                                "/>
+
+                                                <div>
+                                                    <h4 className="
+                                                        text-primary
+                                                        font-semibold
+                                                        mb-1
+                                                    ">
+                                                        Understanding Grad-CAM
+                                                    </h4>
+
+                                                    <p className="
+                                                        text-secondary
+                                                        text-sm
+                                                        leading-6
+                                                        font-secondary
+                                                    ">
+                                                        The highlighted regions represent image
+                                                        features that contributed to the model's
+                                                        prediction of{" "}
+                                                        <span className="font-semibold text-primary">
+                                                            {getDiseaseName(result.disease)}
+                                                        </span>.
+                                                        This visualization helps interpret the
+                                                        model's output, but does not independently
+                                                        confirm the disease or guarantee prediction
+                                                        accuracy.
+                                                    </p>
+                                                </div>
+                                            </div>
+
+                                        </section>
+                                    )}
+
+
+
                                     {/* DETAILED REPORT */}
 
                                     <div

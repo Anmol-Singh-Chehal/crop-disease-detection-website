@@ -210,6 +210,12 @@ export default function ImageUploader({ cropType }) {
                 eggplant: "https://crop-detection-models.onrender.com/predict/eggplant"
             }[cropType];
 
+            // const endpoint = {
+            //     maize: "http://127.0.0.1:8000/predict/maize",
+            //     rice: "http://127.0.0.1:8000/predict/rice",
+            //     eggplant: "http://127.0.0.1:8000/predict/eggplant"
+            // }[cropType];
+
             const results = [];
 
 
@@ -279,31 +285,30 @@ export default function ImageUploader({ cropType }) {
                 -----------------------------------------
                 */
 
+                
                 results.push({
-
                     id: image.id,
 
-                    /*
-                    IMPORTANT:
-                    Use DATA URL here, NOT blob URL.
-                    */
-
+                    // Original image
                     preview: imageDataURL,
 
                     name: image.file.name,
-
                     crop: cropType,
 
-                    disease:
-                        prediction.disease,
+                    // Prediction response
+                    disease: prediction.disease,
+                    confidence: prediction.confidence,
+                    class_index: prediction.class_index,
 
-                    confidence:
-                        prediction.confidence,
+                    // Grad-CAM response
+                    gradcam: prediction.gradcam
+                        ? `data:image/${prediction.gradcam_format || "png"};base64,${prediction.gradcam}`
+                        : null,
 
-                    class_index:
-                        prediction.class_index
-
+                    gradcam_format: prediction.gradcam_format || "png",
+                    gradcam_encoding: prediction.gradcam_encoding || "base64"
                 });
+
 
 
                 /*
