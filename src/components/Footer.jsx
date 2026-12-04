@@ -161,7 +161,7 @@ export default function Footer() {
                 font-semibold
               "
             >
-              AgriSense
+              SurkshaKavach
             </a>
 
           </div>

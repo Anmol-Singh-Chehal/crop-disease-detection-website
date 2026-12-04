@@ -116,23 +116,23 @@ export default function Home() {
 
 
       {/* ========================================== */}
-      {/* WHY AGRISENSE */}
+      {/* WHY SurkshaKavach */}
       {/* ========================================== */}
 
       <section className="flex justify-center flex-col items-center gap-4 bg-background-body sm:px-4 lg:px-10 sm:pb-10">
 
         <TextUtil
           wantBeforeContent={true}
-          text={home.whyAgriSense.eyebrow}
+          text={home.whySurkshaKavach.eyebrow}
         />
 
         <p className="text-center text-primary sm:text-2xl md:heading-xl font-semibold">
-          {home.whyAgriSense.heading}
+          {home.whySurkshaKavach.heading}
         </p>
 
         <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
 
-          {home.whyAgriSense.cards.map((card, index) => (
+          {home.whySurkshaKavach.cards.map((card, index) => (
             <PropertiesCard
               key={index}
               icon={card.icon}

@@ -501,7 +501,7 @@ export default function Results() {
             );
 
             doc.text(
-                "AgriSense",
+                "SurkshaKavach",
                 margin,
                 y
             );
@@ -1373,7 +1373,7 @@ export default function Results() {
 
                 doc.text(
 
-                    `AgriSense • ${i}/${pageCount}`,
+                    `SurkshaKavach • ${i}/${pageCount}`,
 
                     pageWidth / 2,
 
@@ -1405,7 +1405,7 @@ export default function Results() {
 
             doc.save(
 
-                `AgriSense_${safeDisease}_Report.pdf`
+                `SurkshaKavach_${safeDisease}_Report.pdf`
 
             );
 

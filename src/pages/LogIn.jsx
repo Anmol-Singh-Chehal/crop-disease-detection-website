@@ -37,7 +37,7 @@ export default function LogIn() {
 
         <div className='flex flex-col gap-2 w-full'>
           <TextUtil wantBeforeContent={true} text={"welcome back"}/>
-            <h2 className='text-left text-primary sm:text-2xl md:text-3xl lg:text-4xl font-semibold md:heading-xl'>Log in to AgriSense</h2>
+            <h2 className='text-left text-primary sm:text-2xl md:text-3xl lg:text-4xl font-semibold md:heading-xl'>Log in to SurkshaKavach</h2>
             <div className='flex gap-2'>
               <p className='text-left text-secondary font-secondary sm:text-md'>New here?</p>
               <NavLink to={"/signup"} className={"text-muted font-semibold font-secondary hover:underline"}>Create an account</NavLink>

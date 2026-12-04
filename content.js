@@ -31,8 +31,8 @@ const content = {
         },
         imageAlt: "Maize crop",
       },
-      whyAgriSense: {
-        eyebrow: "why agrisense",
+      whySurkshaKavach: {
+        eyebrow: "why SurkshaKavach",
         heading: "Everything a plant pathologist would check — now in your pocket",
         cards: [
           {
@@ -99,14 +99,14 @@ const content = {
         eyebrow: "quick answers",
         heading: "Frequently asked questions.",
         questions: [
-          "Is AgriSense free to use?",
+          "Is SurkshaKavach free to use?",
           "Which crops are supported?",
-          "Which languages does AgriSense support?",
+          "Which languages does SurkshaKavach support?",
         ],
         answers: [
           "The core detection tool is free for individual farmers. Cooperatives and agri-businesses can unlock bulk scanning on a paid plan.",
-          "AgriSense currently detects diseases in maize, rice, and eggplant, with more crops being added as our model library grows. See the full list on the Crop Information page.",
-          "AgriSense is available in English and Hindi today. We're a student-built project and are actively working on adding more regional languages.",
+          "SurkshaKavach currently detects diseases in maize, rice, and eggplant, with more crops being added as our model library grows. See the full list on the Crop Information page.",
+          "SurkshaKavach is available in English and Hindi today. We're a student-built project and are actively working on adding more regional languages.",
         ],
         viewAll: "View all FAQs",
       },
@@ -118,8 +118,8 @@ const content = {
           firstLine: "Started as a college project,",
           secondLine: "not a boardroom pitch.",
         },
-        description: "AgriSense began as a project between four students who kept hearing the same story from farmers — a disease caught too late costs an entire season. We set out to build a model that could catch it early, explain it clearly, and tell you exactly what to do next, in a language you actually speak.",
-        imageAlt: "AgriSense story",
+        description: "SurkshaKavach began as a project between four students who kept hearing the same story from farmers — a disease caught too late costs an entire season. We set out to build a model that could catch it early, explain it clearly, and tell you exactly what to do next, in a language you actually speak.",
+        imageAlt: "SurkshaKavach story",
       },
       values: [
         {
@@ -190,7 +190,7 @@ const content = {
       },
     },
     profile: {
-      role: "AgriSense User",
+      role: "SurkshaKavach User",
       buttons: {
         resetPassword: "Reset Password",
         editProfile: "Edit Profile",
@@ -251,7 +251,7 @@ const content = {
         },
         email: {
           title: "Email",
-          description: "hello@agrisense.example",
+          description: "hello@SurkshaKavach.example",
         },
       },
     },
@@ -277,7 +277,7 @@ const content = {
         hindi: "हि",
       },
       images: {
-        logoAlt: "AgriSense logo",
+        logoAlt: "SurkshaKavach logo",
         profileAlt: "User profile",
       },
     },
@@ -306,11 +306,11 @@ const content = {
         howItWorks: "How It Works?",
       },
       bottom: {
-        copyright: "© 2026 AgriSense Labs. All rights reserved.",
+        copyright: "© 2026 SurkshaKavach Labs. All rights reserved.",
         disclaimer: "Student project — for educational and field-guidance purposes only.",
       },
       images: {
-        logoAlt: "AgriSense logo",
+        logoAlt: "SurkshaKavach logo",
       },
     },
     results: {
@@ -876,7 +876,7 @@ const content = {
         saveButton: "Save Report as PDF",
         generating: "Generating PDF...",
         generated: "Report saved successfully",
-        title: "AgriSense Field Report",
+        title: "SurkshaKavach Field Report",
         crop: "Crop",
         disease: "Disease",
         confidence: "Confidence",
@@ -922,7 +922,7 @@ const content = {
         },
         imageAlt: "मक्के की फसल",
       },
-      whyAgriSense: {
+      whySurkshaKavach: {
         eyebrow: "एग्रीसेंस क्यों",
         heading: "जो एक कृषि विशेषज्ञ जाँचता है, वह अब आपकी जेब में",
         cards: [
@@ -990,14 +990,14 @@ const content = {
         eyebrow: "त्वरित उत्तर",
         heading: "अक्सर पूछे जाने वाले प्रश्न।",
         questions: [
-          "क्या AgriSense का उपयोग मुफ्त है?",
+          "क्या SurkshaKavach का उपयोग मुफ्त है?",
           "कौन-कौन सी फसलें समर्थित हैं?",
-          "AgriSense किन भाषाओं में उपलब्ध है?",
+          "SurkshaKavach किन भाषाओं में उपलब्ध है?",
         ],
         answers: [
           "मुख्य रोग पहचान सुविधा व्यक्तिगत किसानों के लिए मुफ्त है। सहकारी संस्थाएँ और कृषि व्यवसाय भुगतान योजना के माध्यम से बड़ी संख्या में तस्वीरों की जाँच कर सकते हैं।",
-          "फिलहाल AgriSense मक्का, चावल और बैंगन में रोगों की पहचान करता है, और अन्य फसलों को हमारी मॉडल लाइब्रेरी बढ़ने के साथ जोड़ा जा रहा है। पूरी सूची Crop Information पेज पर देखें।",
-          "AgriSense फिलहाल अंग्रेज़ी और हिंदी में उपलब्ध है। हम एक छात्र-निर्मित प्रोजेक्ट हैं और और अधिक क्षेत्रीय भाषाएँ जोड़ने पर सक्रिय रूप से काम कर रहे हैं।",
+          "फिलहाल SurkshaKavach मक्का, चावल और बैंगन में रोगों की पहचान करता है, और अन्य फसलों को हमारी मॉडल लाइब्रेरी बढ़ने के साथ जोड़ा जा रहा है। पूरी सूची Crop Information पेज पर देखें।",
+          "SurkshaKavach फिलहाल अंग्रेज़ी और हिंदी में उपलब्ध है। हम एक छात्र-निर्मित प्रोजेक्ट हैं और और अधिक क्षेत्रीय भाषाएँ जोड़ने पर सक्रिय रूप से काम कर रहे हैं।",
         ],
         viewAll: "सभी प्रश्न देखें",
       },
@@ -1009,8 +1009,8 @@ const content = {
           firstLine: "शुरुआत एक कॉलेज प्रोजेक्ट से हुई,",
           secondLine: "किसी बोर्डरूम प्रेजेंटेशन से नहीं।",
         },
-        description: "AgriSense की शुरुआत चार छात्रों के प्रोजेक्ट के रूप में हुई, जिन्होंने बार-बार किसानों से एक ही बात सुनी — देर से पहचाना गया रोग पूरे सीज़न की फसल बर्बाद कर देता है। हमने ऐसा मॉडल बनाने का फैसला किया जो रोग को जल्दी पहचान सके, उसे स्पष्ट रूप से समझा सके और यह बताए कि आगे क्या करना है — वह भी उस भाषा में जो किसान वास्तव में बोलते हैं।",
-        imageAlt: "AgriSense की कहानी",
+        description: "SurkshaKavach की शुरुआत चार छात्रों के प्रोजेक्ट के रूप में हुई, जिन्होंने बार-बार किसानों से एक ही बात सुनी — देर से पहचाना गया रोग पूरे सीज़न की फसल बर्बाद कर देता है। हमने ऐसा मॉडल बनाने का फैसला किया जो रोग को जल्दी पहचान सके, उसे स्पष्ट रूप से समझा सके और यह बताए कि आगे क्या करना है — वह भी उस भाषा में जो किसान वास्तव में बोलते हैं।",
+        imageAlt: "SurkshaKavach की कहानी",
       },
       values: [
         {
@@ -1081,7 +1081,7 @@ const content = {
       },
     },
     profile: {
-      role: "AgriSense उपयोगकर्ता",
+      role: "SurkshaKavach उपयोगकर्ता",
       buttons: {
         resetPassword: "पासवर्ड बदलें",
         editProfile: "प्रोफ़ाइल संपादित करें",
@@ -1142,7 +1142,7 @@ const content = {
         },
         email: {
           title: "ईमेल",
-          description: "hello@agrisense.example",
+          description: "hello@SurkshaKavach.example",
         },
       },
     },
@@ -1197,7 +1197,7 @@ const content = {
         howItWorks: "यह कैसे काम करता है?",
       },
       bottom: {
-        copyright: "© 2026 AgriSense Labs. सर्वाधिकार सुरक्षित।",
+        copyright: "© 2026 SurkshaKavach Labs. सर्वाधिकार सुरक्षित।",
         disclaimer: "छात्र प्रोजेक्ट — केवल शैक्षिक और खेत-मार्गदर्शन उद्देश्यों के लिए।",
       },
       images: {
@@ -1789,7 +1789,7 @@ const content = {
         saveButton: "रिपोर्ट PDF में सेव करें",
         generating: "PDF तैयार हो रही है...",
         generated: "रिपोर्ट सफलतापूर्वक सेव हो गई",
-        title: "AgriSense फसल रिपोर्ट",
+        title: "SurkshaKavach फसल रिपोर्ट",
         crop: "फसल",
         disease: "रोग",
         confidence: "विश्वास स्तर",

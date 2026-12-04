@@ -181,7 +181,7 @@ export default function Navbar() {
                 font-semibold
               "
             >
-              AgriSense
+              SurkshaKavach
             </NavLink>
 
           </div>
@@ -681,7 +681,7 @@ export default function Navbar() {
                   text-primary
                 "
               >
-                AgriSense
+                SurkshaKavach
               </NavLink>
 
             </div>
